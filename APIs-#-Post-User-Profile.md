@@ -8,6 +8,8 @@ POST https://uc.sxhengrun.cn/api/settings/profile
 
 ### Body
 
+```application/json```
+
 ```json
 {
     "fullName": "王老五",
