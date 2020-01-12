@@ -28,6 +28,7 @@ GET https:/api.sxhengrun.cn/purchase/purchase?offset=0&limit=10[&types=type0,typ
         "publishAt": 1578837018176,
         "publishBy": "xxxx-xxxx-xxxx-xxxx-xxx",
         "completed": false,
+        "quoteCount": 1,
         "photos": [
             {
                 "userId": "xxxx-xxxx-xxxx-xxxx-xxx",
@@ -54,6 +55,7 @@ GET https:/api.sxhengrun.cn/purchase/purchase?offset=0&limit=10[&types=type0,typ
         "publishAt": 1578837012011,
         "publishBy": "xxxx-xxxx-xxxx-xxxx-xxx",
         "completed": false,
+        "quoteCount": 10,
         "photos": [
             {
                 "userId": "xxxx-xxxx-xxxx-xxxx-xxx",
@@ -80,6 +82,7 @@ GET https:/api.sxhengrun.cn/purchase/purchase?offset=0&limit=10[&types=type0,typ
         "publishAt": 1578835174085,
         "publishBy": "xxxx-xxxx-xxxx-xxxx-xxx",
         "completed": false,
+        "quoteCount": 1,
         "photos": [
             {
                 "userId": "xxxx-xxxx-xxxx-xxxx-xxx",
@@ -103,6 +106,7 @@ GET https:/api.sxhengrun.cn/purchase/purchase?offset=0&limit=10[&types=type0,typ
 |publishAt|timestamp|采购信息发布时间|
 |publishBy|string|采购信息发布人ID|
 |completed|boolean|是否已完成采购|
+|quoteCount|number|报价数量|
 |photos.imageId|string|相册图片ID|
 |photos.showOrder|int|相册图片顺序(实际上可不管此字段, 返回的数组已经排好序了)|
 |photos.url|string|相册图片原图地址|
