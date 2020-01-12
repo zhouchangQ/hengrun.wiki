@@ -3,7 +3,7 @@
 ### Url
 
 ```
-DELETE https://uc.sxhengrun.cn/purchase/purchase?id=purchaseId
+DELETE https://api.sxhengrun.cn/purchase/purchase?id=purchaseId
 ```
 ### Params
 
