@@ -3,7 +3,7 @@
 ### Url
 
 ```
-POST https://uc.sxhengrun.cn/purchase/quote?purchaseId=14
+POST https://api.sxhengrun.cn/purchase/quote?purchaseId=14
 ```
 
 ### Body
