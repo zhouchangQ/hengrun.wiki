@@ -25,4 +25,5 @@
 * [新增/修改采购信息](APIs-%23-Purchase-Post)
 * [删除采购信息](APIs-%23-Purchase-Delete)
 * [完成采购](APIs-%23-Purchase-Complete)
+* [报价](APIs-%23-Quote-Post)
 
