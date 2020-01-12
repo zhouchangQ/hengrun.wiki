@@ -3,7 +3,7 @@
 ### Url
 
 ```
-POST https://uc.sxhengrun.cn/purchase/purchase?offset=0&limit=10[types=type0,type1,...&order=ASC|DESC]
+GET https://uc.sxhengrun.cn/purchase/purchase?offset=0&limit=10[types=type0,type1,...&order=ASC|DESC]
 ```
 
 ### Params
