@@ -18,3 +18,11 @@
 * [获取所有采购员信息](APIs-%23-Get-Purchaser)
 * [新增采购员信息](APIs-%23-Post-Purchaser)
 * [删除采购员信息](APIs-%23-Delete-Purchaser)
+
+## 采购
+
+* [获取采购信息](APIs-%23-Purchase-Get-By-Limit)
+* [新增/修改采购信息](APIs-%23-Purchase-Post)
+* [删除采购信息](APIs-%23-Purchase-Delete)
+* [完成采购](APIs-%23-Purchase-Complete)
+
