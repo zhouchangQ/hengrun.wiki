@@ -83,7 +83,7 @@ GET https:/api.sxhengrun.cn/purchase/quote?purchaseId=14
 
 |属性名|参数类型|说明|
 |---|---|---|
-|id|number|采购项目ID|
+|id|number|报价ID|
 |tel|number|联系方式|
 |details|string|详情|
 |quoteAt|timestamp|报价时间|
