@@ -18,6 +18,7 @@
 * [获取所有采购员信息](APIs-%23-Get-Purchaser)
 * [新增采购员信息](APIs-%23-Post-Purchaser)
 * [删除采购员信息](APIs-%23-Delete-Purchaser)
+* [分页查询供应商信息](APIs-%23-Get-Saler)
 
 ## 采购
 
