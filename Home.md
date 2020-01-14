@@ -28,3 +28,16 @@
 * [报价](APIs-%23-Quote-Post)
 * [查看报价](APIs-%23-Quote-Get)
 
+## 甩卖
+
+* [获取甩卖信息](APIs-%23-Sale-Get-By-Limit)
+* [获取我发布的甩卖信息](APIs-%23-Sale-Mine-Get-By-Limit)
+* [新增/修改甩卖信息](APIs-%23-Sale-Post)
+* [删除甩卖信息](APIs-%23-Sale-Delete)
+
+## 弹框
+
+* [普通用户获取弹框数据](APIs-%23-Headline-Get)
+* [管理员获取弹框数据用于编辑](APIs-%23-Headline-Edit-Get)
+* [保存弹框数据](APIs-%23-Headline-Edit-Post)
+
