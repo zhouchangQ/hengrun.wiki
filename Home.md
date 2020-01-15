@@ -20,6 +20,10 @@
 * [删除采购员信息](APIs-%23-Delete-Purchaser)
 * [分页查询供应商信息](APIs-%23-Get-Saler)
 
+## 图片服务
+
+* [图片上传下载](STAR-APIs-%23-Image)
+
 ## 采购
 
 * [获取采购信息](APIs-%23-Purchase-Get-By-Limit)
