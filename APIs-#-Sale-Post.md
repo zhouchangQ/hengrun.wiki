@@ -12,17 +12,17 @@ POST https://api.sxhengrun.cn/purchase/sale
 
 ```json
 {
-    "id": "12",
-    "title": "快来买",
-    "tel": "123456",
-    "type": "水果",
-    "details": "我这货多给钱就卖",
+    "id": "3",
+    "title": "大白菜",
+    "tel": "88888888",
+    "type": "蔬菜",
+    "details": "入冬啦，大量白菜出售！",
     "photos": [
         {
-            "imageId": "xxxx-xxxx-xxxx-xxxx-xxxx"
+            "imageId": "xxxx-xxxx-xxxx-xxxx"
         },
         {
-            "imageId": "xxxx-xxxx-xxxx-xxxx-xxxx"
+            "imageId": "xxxx-xxxx-xxxx-xxxx"
         }
     ]
 }
