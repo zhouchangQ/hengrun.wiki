@@ -20,70 +20,77 @@ GET https:/api.sxhengrun.cn/purchase/sale?offset=0&limit=10[&types=type0,type1,.
 ```json
 [
     {
-        "id": "2",
-        "title": "快来买",
-        "tel": "123456",
+        "id": "3",
+        "title": "大白菜",
+        "tel": "88888888",
         "type": "蔬菜",
-        "details": "我这货多给钱就卖",
-        "publishAt": 1579011961154,
-        "publishBy": "1",
+        "details": "入冬啦，大量白菜出售！",
+        "publishAt": 1579076252873,
+        "publishBy": "xxxx-xxxx-xxxx-xxxx-xxxx",
         "photos": [
             {
-                "userId": "xxxx-xxxx-xxxx-xxxx-xxx",
-                "imageId": "xxxx-xxxx-xxxx-xxxx-xxx",
+                "userId": "xxxx-xxxx-xxxx-xxxx-xxxx",
+                "imageId": "xxxx-xxxx-xxxx-xxxx-xxxx",
                 "showOrder": 0,
-                "url": "https://image.sxhengrun.cn/archived/xxxxxxx",
-                "thumbUrl": "https://image.sxhengrun.cn/archived/xxxxxx"
+                "url": "https://image.sxhengrun.cn/archived/xxxx-xxxx-xxxx-xxxx-xxxx",
+                "thumbUrl": "https://image.sxhengrun.cn/archived/xxxx-xxxx-xxxx-xxxx-xxxx"
             },
             {
-                "userId": "xxxx-xxxx-xxxx-xxxx-xxx",
-                "imageId": "xxxx-xxxx-xxxx-xxxx-xxx",
+                "userId": "xxxx-xxxx-xxxx-xxxx-xxxx",
+                "imageId": "xxxx-xxxx-xxxx-xxxx-xxxx",
                 "showOrder": 1,
-                "url": "https://image.sxhengrun.cn/archived/xxxxxxx",
-                "thumbUrl": "https://image.sxhengrun.cn/archived/xxxxxx"
+                "url": "https://image.sxhengrun.cn/archived/xxxx-xxxx-xxxx-xxxx-xxxx",
+                "thumbUrl": "https://image.sxhengrun.cn/archived/xxxx-xxxx-xxxx-xxxx-xxxx"
             }
         ]
     },
     {
-        "id": "3",
-        "title": "快来买",
+        "id": "2",
+        "title": "黄瓜",
         "tel": "123456",
         "type": "蔬菜",
-        "details": "我这货多给钱就卖",
-        "publishAt": 1579011961154,
-        "publishBy": "1",
+        "details": "大量黄瓜，给钱就卖",
+        "publishAt": 1579076150301,
+        "publishBy": "xxxx-xxxx-xxxx-xxxx-xxxx",
         "photos": [
             {
-                "userId": "xxxx-xxxx-xxxx-xxxx-xxx",
-                "imageId": "xxxx-xxxx-xxxx-xxxx-xxx",
+                "userId": "xxxx-xxxx-xxxx-xxxx-xxxx",
+                "imageId": "xxxx-xxxx-xxxx-xxxx-xxxx",
                 "showOrder": 0,
-                "url": "https://image.sxhengrun.cn/archived/xxxxxxx",
-                "thumbUrl": "https://image.sxhengrun.cn/archived/xxxxxx"
+                "url": "https://image.sxhengrun.cn/archived/xxxx-xxxx-xxxx-xxxx-xxxx",
+                "thumbUrl": "https://image.sxhengrun.cn/archived/xxxx-xxxx-xxxx-xxxx-xxxx"
             },
             {
-                "userId": "xxxx-xxxx-xxxx-xxxx-xxx",
-                "imageId": "xxxx-xxxx-xxxx-xxxx-xxx",
+                "userId": "xxxx-xxxx-xxxx-xxxx-xxxx",
+                "imageId": "xxxx-xxxx-xxxx-xxxx-xxxx",
                 "showOrder": 1,
-                "url": "https://image.sxhengrun.cn/archived/xxxxxxx",
-                "thumbUrl": "https://image.sxhengrun.cn/archived/xxxxxx"
+                "url": "https://image.sxhengrun.cn/archived/xxxx-xxxx-xxxx-xxxx-xxxx",
+                "thumbUrl": "https://image.sxhengrun.cn/archived/xxxx-xxxx-xxxx-xxxx-xxxx"
             }
         ]
     },
     {
         "id": "1",
-        "title": "快来买",
+        "title": "樱桃",
         "tel": "123456",
-        "type": "蔬菜",
-        "details": "我这货多给钱就卖",
-        "publishAt": 1579011961154,
-        "publishBy": "1",
+        "type": "水果",
+        "details": "采购烟台大樱桃400斤",
+        "publishAt": 1579076048114,
+        "publishBy": "xxxx-xxxx-xxxx-xxxx-xxxx",
         "photos": [
             {
-                "userId": "xxxx-xxxx-xxxx-xxxx-xxx",
-                "imageId": "xxxx-xxxx-xxxx-xxxx-xxx",
+                "userId": "xxxx-xxxx-xxxx-xxxx-xxxx",
+                "imageId": "xxxx-xxxx-xxxx-xxxx-xxxx",
                 "showOrder": 0,
-                "url": "https://image.sxhengrun.cn/archived/xxxxxxx",
-                "thumbUrl": "https://image.sxhengrun.cn/archived/xxxxxx"
+                "url": "https://image.sxhengrun.cn/archived/xxxx-xxxx-xxxx-xxxx-xxxx",
+                "thumbUrl": "https://image.sxhengrun.cn/archived/xxxx-xxxx-xxxx-xxxx-xxxx"
+            },
+            {
+                "userId": "xxxx-xxxx-xxxx-xxxx-xxxx",
+                "imageId": "xxxx-xxxx-xxxx-xxxx-xxxx",
+                "showOrder": 1,
+                "url": "https://image.sxhengrun.cn/archived/xxxx-xxxx-xxxx-xxxx-xxxx",
+                "thumbUrl": "https://image.sxhengrun.cn/archived/xxxx-xxxx-xxxx-xxxx-xxxx"
             }
         ]
     }
