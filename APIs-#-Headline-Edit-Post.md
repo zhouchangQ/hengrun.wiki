@@ -30,6 +30,7 @@ POST https://api.sxhengrun.cn/purchase/headline/edit
 |---|---|---|
 |title|string|标题|
 |details|string|详情|
+|active|boolean|是否开启弹框|
 |photos|object[]|相册图片, 有序数组|
 |photos.imageId|string|相册图片ID|
 
