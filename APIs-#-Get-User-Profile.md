@@ -12,7 +12,7 @@ GET https://uc.sxhengrun.cn/api/settings/profile
 {
     "nickName": "Hulk",
     "berth": "6666铺",
-    "scope": "蔬菜,水果",
+    "scope": "蔬菜",
     "companyName": "果蔬王",
     "mobile": "1xxxxxxxxxx",
     "fullName": "王老五",
