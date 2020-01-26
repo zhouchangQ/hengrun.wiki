@@ -22,3 +22,5 @@ GET https://uc.sxhengrun.cn/api/purchaser
     }
 ]
 ```
+
+* fullName可能没有值（null或undefined），注意处理
