@@ -3,7 +3,7 @@
 ### Url
 
 ```
-GET https:/uc.sxhengrun.cn/saler?offset=0&limit=10[&scopes=type0,type1]
+GET https:/uc.sxhengrun.cn/api/saler?offset=0&limit=10[&scopes=type0,type1]
 ```
 
 ### Params
